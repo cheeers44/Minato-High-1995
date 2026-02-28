@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Nanum+Pen+Script&family=Noto+Serif+JP:wght@200;400;700&family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Potta+One&display=swap');
+
+@theme {
+  --font-serif: "Noto Serif JP", serif;
+  --font-sans: "Zen Kaku Gothic New", sans-serif;
+  --font-hand: "Kaushan Script", cursive;
+  --font-k-hand: "Nanum Pen Script", cursive;
+  --font-mincho: "Shippori Mincho", serif;
+  --font-cute: "Potta One", cursive;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc; /* Slate-50 for a plain/standard look */
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Custom Scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Text selection color */
+::selection {
+  background: #e0f2fe; /* Light blue */
+  color: #0f172a;
+}
