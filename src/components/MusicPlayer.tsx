@@ -8,9 +8,8 @@ export default function MusicPlayer() {
   const [showHint, setShowHint] = useState(true);
   const audioRef = useRef<HTMLAudioElement>(null);
 
-  // 1995년 감성의 아련한 피아노 곡 (Pixabay Free Music: "Sentimental" by Lesfm)
-  // Alternative: https://cdn.pixabay.com/audio/2022/09/02/audio_72502a492a.mp3
-  const MUSIC_URL = "https://cdn.pixabay.com/audio/2022/09/02/audio_72502a492a.mp3";
+  // 지브리 감성 (Ghibli Style) - "Beautiful Piano" by Lesfm
+  const MUSIC_URL = "https://cdn.pixabay.com/audio/2022/05/27/audio_1808fbf07a.mp3";
 
   useEffect(() => {
     // Hide hint after 5 seconds
@@ -114,7 +113,7 @@ export default function MusicPlayer() {
           >
             <div className="flex flex-col">
               <span className="text-[10px] text-slate-400 font-mono uppercase tracking-wider">Now Playing</span>
-              <span className="text-xs text-slate-700 font-serif italic">Memory of 1995</span>
+              <span className="text-xs text-slate-700 font-serif italic">Summer of 1995</span>
             </div>
           </motion.div>
         )}

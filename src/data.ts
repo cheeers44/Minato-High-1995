@@ -5,6 +5,7 @@ export interface Character {
   name: string;
   kanji?: string;
   role: string;
+  clubRole?: string; // Video Club Role
   class: string;
   age: number;
   height: string;
@@ -30,6 +31,7 @@ export const characters: Character[] = [
     name: '쿠로키 유우',
     kanji: '黒木 優',
     role: '반장 / 영상부회장',
+    clubRole: '영상부 - 등장',
     class: '3-2',
     age: 19,
     height: '178cm',
@@ -52,6 +54,7 @@ export const characters: Character[] = [
     name: '미카미 토오루',
     kanji: '三上 透',
     role: '영상부원',
+    clubRole: '영상부 - 카메라',
     class: '3-2',
     age: 20,
     height: '180cm',
@@ -74,10 +77,11 @@ export const characters: Character[] = [
     name: '히노 나츠',
     kanji: '日野 夏',
     role: '영상부원',
+    clubRole: '영상부 - 대본',
     class: '3-2',
     age: 19,
     height: '165cm',
-    seat: '창가 쪽 분단, 앞에서 세 번째 자리',
+    seat: '창가 쪽 분단, 앞에서 세 번째 자리 (이츠키의 짝꿍)',
     personality: 'ESTP (7w8). 불의를 못 참음. 리액션이 큼. 도쿄에서 오코노미야키 분점을 내는 게 꿈.',
     mbti: 'ESTP',
     likes: ['간식거리', '흰 쌀밥', '축제 야키소바'],
@@ -96,10 +100,11 @@ export const characters: Character[] = [
     name: '쿠가 이츠키',
     kanji: '久我 樹',
     role: '영상부원',
+    clubRole: '영상부 - 연출',
     class: '3-2',
     age: 19,
     height: '178cm',
-    seat: '가운데 분단, 앞에서 세 번째 자리 (나츠 옆자리)',
+    seat: '창가 쪽 분단, 앞에서 세 번째 자리 (나츠의 짝꿍)',
     personality: 'ENTP (7w6). 항상 웃고 가볍고 친절함. 진심을 장난으로 숨김.',
     mbti: 'ENTP',
     likes: ['나츠네 오코노미야키', '메론소다', '밴드 공연 티켓'],
@@ -120,7 +125,7 @@ export const characters: Character[] = [
     class: '3-2',
     age: 19,
     height: '162cm',
-    seat: '가운데 분단, 뒤에서 두 번째 자리 (유우 옆자리)',
+    seat: '복도 쪽 분단, 뒤에서 두 번째 자리 (호노카 앞자리)',
     personality: 'INFJ (3w4). 겉은 얌전하나 속은 계산 빠름. 선동과 연기에 능함.',
     mbti: 'INFJ',
     likes: ['반짝이는 것', '미술 시간', '자신이 특별할 때'],
@@ -141,7 +146,7 @@ export const characters: Character[] = [
     class: '3-2',
     age: 19,
     height: '168cm',
-    seat: '가운데 분단, 맨 뒷자리 (토오루 옆자리)',
+    seat: '복도 쪽 분단, 맨 뒷자리',
     personality: 'INTJ (5w4). 조용하고 얌전함. 겉과 속이 다름. 교묘하게 상대를 궁지에 몲.',
     mbti: 'INTJ',
     likes: ['도서관', '비 내리는 소리'],

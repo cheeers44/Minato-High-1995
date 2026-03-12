@@ -1,7 +1,7 @@
 import Hero from './components/Hero';
 import WorldSection from './components/WorldSection';
 import CharacterGallery from './components/CharacterGallery';
-import RelationshipMap from './components/RelationshipMap';
+import ClassroomMap from './components/ClassroomMap';
 import FilmGrain from './components/FilmGrain';
 import AnimeParticles from './components/AnimeParticles';
 import CustomCursor from './components/CustomCursor';
@@ -33,7 +33,7 @@ export default function App() {
         <Hero />
         <WorldSection />
         <CharacterGallery />
-        <RelationshipMap />
+        <ClassroomMap />
       </main>
 
       <footer className="py-20 bg-slate-100 text-slate-600 text-center font-serif border-t border-slate-200 relative overflow-hidden">

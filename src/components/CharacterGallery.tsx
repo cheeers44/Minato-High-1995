@@ -95,7 +95,13 @@ const CharacterCard: React.FC<CharacterCardProps> = ({ character, index, onClick
         <h3 className="text-2xl font-serif font-bold text-slate-800 mb-1 group-hover:text-pink-600 transition-colors">
             {character.name}
         </h3>
-        <p className="text-sm font-serif text-slate-500 italic">{character.kanji}</p>
+        <p className="text-sm font-serif text-slate-500 italic mb-2">{character.kanji}</p>
+        
+        {character.clubRole && (
+          <span className="inline-block bg-slate-800 text-white text-xs font-bold px-2 py-1 rounded-sm tracking-wider">
+            {character.clubRole}
+          </span>
+        )}
       </div>
 
       {/* Handwritten Note */}
@@ -154,7 +160,12 @@ function CharacterModal({ character, onClose }: { character: Character, onClose:
                 >
                     {character.name}
                 </motion.h2>
-                <p className="text-slate-500 font-serif text-xl">{character.kanji}</p>
+                <p className="text-slate-500 font-serif text-xl mb-3">{character.kanji}</p>
+                {character.clubRole && (
+                  <span className="inline-block bg-slate-800 text-white text-xs font-bold px-2 py-1 rounded-sm tracking-wider">
+                    {character.clubRole}
+                  </span>
+                )}
             </div>
             
             <div className="space-y-4 font-serif">
