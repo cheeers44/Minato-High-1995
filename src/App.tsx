@@ -5,7 +5,6 @@ import ClassroomMap from './components/ClassroomMap';
 import FilmGrain from './components/FilmGrain';
 import AnimeParticles from './components/AnimeParticles';
 import CustomCursor from './components/CustomCursor';
-import MusicPlayer from './components/MusicPlayer';
 import { motion, useScroll, useSpring } from 'framer-motion';
 
 export default function App() {
@@ -19,7 +18,6 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-50 selection:bg-blue-100 selection:text-blue-900 cursor-none">
       <CustomCursor />
-      <MusicPlayer />
       {/* Progress Bar */}
       <motion.div
         className="fixed top-0 left-0 right-0 h-1 bg-blue-500 origin-left z-50"
